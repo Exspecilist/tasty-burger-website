@@ -1,0 +1,312 @@
+/* Custom CSS for Tasty Burger Website */
+
+:root {
+    --primary-red: #b22222;
+    --secondary-red: #8b0000;
+    --accent-yellow: #ffd700;
+    --text-white: #ffffff;
+    --text-dark: #333333;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, var(--primary-red) 0%, var(--secondary-red) 100%);
+    color: var(--text-white);
+    overflow-x: hidden;
+}
+
+/* Navigation Styles */
+.custom-navbar {
+    background: rgba(178, 34, 34, 0.95) !important;
+    backdrop-filter: blur(10px);
+    padding: 1rem 0;
+    box-shadow: 0 2px 20px rgba(0, 0, 0, 0.3);
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-icon {
+    font-size: 2rem;
+    color: var(--accent-yellow);
+    background: rgba(255, 215, 0, 0.2);
+    padding: 10px;
+    border-radius: 50%;
+}
+
+.logo-text {
+    font-weight: bold;
+    font-size: 1.2rem;
+    line-height: 1.2;
+    color: var(--text-white);
+}
+
+.navbar-nav .nav-link {
+    color: var(--text-white) !important;
+    font-weight: 600;
+    margin: 0 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+    color: var(--accent-yellow) !important;
+}
+
+.navbar-nav .nav-link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -5px;
+    left: 50%;
+    background-color: var(--accent-yellow);
+    transition: all 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover::after,
+.navbar-nav .nav-link.active::after {
+    width: 100%;
+    left: 0;
+}
+
+.contact-link {
+    color: var(--accent-yellow) !important;
+}
+
+.cart-icon {
+    font-size: 1.2rem;
+}
+
+/* Hero Section */
+.hero-section {
+    min-height: 100vh;
+    position: relative;
+    background: linear-gradient(135deg, var(--primary-red) 0%, var(--secondary-red) 100%);
+    overflow: hidden;
+}
+
+.hero-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: radial-gradient(circle at 30% 40%, rgba(255, 255, 255, 0.1) 0%, transparent 50%);
+    pointer-events: none;
+}
+
+.burger-container {
+    position: relative;
+    text-align: center;
+    margin-top: 100px;
+}
+
+.price-badge {
+    position: absolute;
+    top: -20px;
+    right: 50px;
+    background: var(--accent-yellow);
+    color: var(--text-dark);
+    padding: 15px 20px;
+    border-radius: 50%;
+    font-weight: bold;
+    z-index: 10;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+    animation: pulse 2s infinite;
+}
+
+.price-badge span {
+    display: block;
+    font-size: 0.8rem;
+    margin-bottom: 5px;
+}
+
+.price-badge strong {
+    font-size: 1.2rem;
+}
+
+.burger-image img {
+    max-width: 100%;
+    height: auto;
+    filter: drop-shadow(0 10px 30px rgba(0, 0, 0, 0.4));
+    animation: float 3s ease-in-out infinite;
+}
+
+.floating-hearts {
+    position: absolute;
+    left: -50px;
+    top: 50%;
+}
+
+.floating-hearts i {
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 1.5rem;
+    display: block;
+    margin: 10px 0;
+    animation: heartbeat 2s ease-in-out infinite;
+}
+
+.heart-2 {
+    animation-delay: 0.5s;
+}
+
+.hero-content {
+    padding-left: 50px;
+}
+
+.hero-title {
+    font-size: 4.5rem;
+    font-weight: 900;
+    line-height: 1;
+    margin-bottom: 20px;
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.3);
+}
+
+.text-outline {
+    -webkit-text-stroke: 3px var(--text-white);
+    -webkit-text-fill-color: transparent;
+    text-shadow: none;
+}
+
+.hero-subtitle {
+    font-size: 2rem;
+    font-weight: 600;
+    margin-bottom: 30px;
+    letter-spacing: 2px;
+}
+
+.hero-description {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 40px;
+    opacity: 0.9;
+    max-width: 500px;
+}
+
+.order-btn {
+    background: var(--accent-yellow);
+    border: none;
+    color: var(--text-dark);
+    font-weight: bold;
+    font-size: 1.1rem;
+    padding: 15px 40px;
+    border-radius: 50px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 20px rgba(255, 215, 0, 0.4);
+}
+
+.order-btn:hover {
+    background: #ffed4e;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(255, 215, 0, 0.6);
+}
+
+.floating-number {
+    position: absolute;
+    right: 50px;
+    top: 50%;
+    font-size: 8rem;
+    font-weight: 900;
+    color: rgba(255, 255, 255, 0.1);
+    z-index: 1;
+}
+
+.project-banner {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: var(--accent-yellow);
+    color: var(--text-dark);
+    padding: 15px 0;
+    transform: skewY(-2deg);
+    transform-origin: top left;
+}
+
+.banner-content {
+    transform: skewY(2deg);
+    text-align: center;
+    font-weight: bold;
+    font-size: 1.1rem;
+    letter-spacing: 1px;
+}
+
+/* Animations */
+@keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-20px); }
+}
+
+@keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+}
+
+@keyframes heartbeat {
+    0%, 100% { transform: scale(1); opacity: 0.6; }
+    50% { transform: scale(1.2); opacity: 1; }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .hero-title {
+        font-size: 3rem;
+    }
+
+    .hero-subtitle {
+        font-size: 1.5rem;
+    }
+
+    .hero-content {
+        padding-left: 0;
+        text-align: center;
+        margin-top: 50px;
+    }
+
+    .burger-container {
+        margin-top: 50px;
+    }
+
+    .floating-number {
+        display: none;
+    }
+
+    .price-badge {
+        right: 20px;
+        top: -10px;
+    }
+
+    .floating-hearts {
+        display: none;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero-title {
+        font-size: 2.5rem;
+    }
+
+    .navbar-nav .nav-link {
+        margin: 5px 0;
+    }
+
+    .banner-content {
+        font-size: 0.9rem;
+    }
+}

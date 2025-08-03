@@ -1,0 +1,24 @@
+{
+  "name": "tasty-burger-website",
+  "version": "1.0.0",
+  "description": "A responsive burger restaurant website built with React and Bootstrap",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server . -p 3000 -o",
+    "dev": "npx live-server --port=3000",
+    "build": "echo 'No build process needed for this static site'"
+  },
+  "keywords": [
+    "react",
+    "bootstrap",
+    "restaurant",
+    "burger",
+    "frontend"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1",
+    "live-server": "^1.2.2"
+  }
+}
